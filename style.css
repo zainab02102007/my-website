@@ -167,16 +167,15 @@ footer p {
 .about-boxes {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
     padding: 40px 5% 60px;
-    flex: 1;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
 .info-box {
     background-color: #E7ECE0;
-    width: 25%;
-    min-width: 260px;
+    width: 350px;
     padding: 30px 20px;
     border: 1px solid #1f4513;
     border-radius: 15px;
